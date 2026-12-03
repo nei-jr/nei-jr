@@ -1,14 +1,26 @@
 ## Oi, eu sou o Nei
 
 Estudante de Estatística na UNESP (FCT, Presidente Prudente) e analista de dados júnior.
-Gosto de entender os métodos por dentro: por isso implemento os algoritmos do zero
+No trabalho, meu dia a dia é análise de dados e BI. O que eu mais gosto, porém, é ciência de dados,
+e por isso estudo machine learning por fora: implemento os algoritmos do zero
 (PyTorch / NumPy), confiro contra o scikit-learn e aplico em dados reais.
 
-- Interesse: machine learning, redução de dimensionalidade, detecção de anomalias e mercado financeiro
-- Buscando: estágio ou vaga júnior em dados
+- Interesse: ciência de dados, machine learning, redução de dimensionalidade, detecção de anomalias e mercado financeiro
+- Buscando: vagas em ciência de dados e análise de dados
 - Contato: [LinkedIn](https://www.linkedin.com/in/nei-jr)
 
-### Projetos
+### Como analista de dados
+
+- Dashboards no Power BI, com DAX, Power Query e modelagem de dados
+- Relatórios de vendas
+- Tratamento e análise de dados em Python (pandas) e Excel
+- Consultas em SQL
+- Desenvolvimento de um CRM interno
+
+### Ciência de dados e machine learning
+
+Os projetos abaixo são estudos que faço por conta própria: cada um implementa um método do zero,
+com a matemática por trás, e testa em dados reais.
 
 <table>
   <tr>
@@ -35,4 +47,6 @@ Gosto de entender os métodos por dentro: por isso implemento os algoritmos do z
 
 ### Ferramentas
 
-Python · PyTorch · NumPy · pandas · scikit-learn · Streamlit · SQL · R · Jupyter · Git · Linux
+- **Análise e BI:** Power BI (DAX, Power Query) · Excel · SQL · Python (pandas) · R
+- **Ciência de dados e ML:** PyTorch · NumPy · scikit-learn · Streamlit · Jupyter
+- **Outros:** Git · Linux
