@@ -20,7 +20,7 @@ e por isso estudo machine learning por fora: implemento os algoritmos do zero
 ### Ciência de dados e machine learning
 
 Os projetos abaixo são estudos que faço por conta própria: cada um implementa um método do zero,
-com a matemática por trás, e testa em dados reais.
+com a matemática por trás, e testa em dados reais ou em casos com gabarito conhecido.
 
 <table>
   <tr>
@@ -34,6 +34,10 @@ com a matemática por trás, e testa em dados reais.
   <tr>
     <td width="300"><a href="https://github.com/nei-jr/mds-do-zero-cidades"><img src="https://raw.githubusercontent.com/nei-jr/mds-do-zero-cidades/main/mapa_real_vs_mds.png" width="280" alt="mds-do-zero-cidades"></a></td>
     <td><a href="https://github.com/nei-jr/mds-do-zero-cidades"><b>mds-do-zero-cidades</b></a><br>MDS clássico: reconstrói o mapa de 14 cidades só a partir das distâncias</td>
+  </tr>
+  <tr>
+    <td width="300"><a href="https://github.com/nei-jr/isomap-do-zero-swiss-roll"><img src="https://raw.githubusercontent.com/nei-jr/isomap-do-zero-swiss-roll/main/img/pca_isomap_folha.png" width="280" alt="isomap-do-zero-swiss-roll"></a></td>
+    <td><a href="https://github.com/nei-jr/isomap-do-zero-swiss-roll"><b>isomap-do-zero-swiss-roll</b></a><br>Isomap do zero em PyTorch: desenrola o Swiss roll com grafo de vizinhos, caminhos mínimos e MDS, e mostra como uma aresta errada estraga o resultado</td>
   </tr>
   <tr>
     <td width="300"><a href="https://github.com/nei-jr/kmeans-vs-gmm-wholesale"><img src="https://raw.githubusercontent.com/nei-jr/kmeans-vs-gmm-wholesale/main/kmeans.png" width="280" alt="kmeans-vs-gmm-wholesale"></a></td>
